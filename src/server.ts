@@ -1,11 +1,25 @@
-import express from "express";
-const app = express();
-const port = 3000;
+import express, {
+  type Application,
+  type Request,
+  type Response,
+} from "express";
+import cookieParser from "cookie-parser";
 
-app.get("/", (req, res) => {
-  res.send("Hello World!");
+const app: Application = express();
+const port = 5000;
+
+app.use(cookieParser());
+app.use(express.json());
+app.get("/", (req: Request, res: Response) => {
+  console.log(req);
+
+  // res.send("this is root rouht");
+  res.status(200).json({
+    success: true,
+    message: "this is root route",
+    author: "PH",
+  });
 });
-
 app.listen(port, () => {
-  console.log(`Example app listening on port ${port}`);
+  console.log(`the express server is running on the ${port}`);
 });
