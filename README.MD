@@ -1,6 +1,6 @@
 # **GET NPM NODE_MODULE FOLDER By CMD:**
 
-npm node NODE_MODULE by cmd: npm -i
+npm node NODE_MODULE by cmd: npm install
 //NPM will automatically create the node_modules folder and install all dependencies listed in your package.json
 
 # **ADD SOME NPM:**
